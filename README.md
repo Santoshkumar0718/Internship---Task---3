@@ -1,1 +1,1 @@
-# Internship---Task---3
+I installed and set up OpenVAS on my Kali Linux machine, configured my local machine IP as the scan target, and ran a full vulnerability scan. After waiting for the scan to complete, I reviewed the detailed report to identify vulnerabilities and their severity. I researched possible fixes and documented the most critical findings along with recommended solutions. Finally, I captured screenshots of the scan results for reporting and created a summary of my observations.
